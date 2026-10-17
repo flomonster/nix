@@ -109,7 +109,9 @@ in {
     xcolor
 
     # 3d graphics
-    blender
+    (blender.override {
+      cudaSupport = true;
+    })
 
     # sncf
     jdk21
@@ -132,7 +134,10 @@ in {
     xdg.portal.enable = false;
   };
 
-  programs.mise.enable = true;
+  programs.mise = {
+    enable = true;
+    package = unstable.mise;
+  };
   programs.direnv = {
     enable = true;
   };
@@ -142,6 +147,11 @@ in {
     plugins = with pkgs.obs-studio-plugins; [
       obs-backgroundremoval
     ];
+    package = pkgs.obs-studio.overrideAttrs (old: {
+      postFixup = (old.postFixup or "") + ''
+        wrapProgram "$out/bin/obs" --set __NV_DISABLE_EXPLICIT_SYNC 1
+      '';
+  });
   };
 
   programs.zsh = {
