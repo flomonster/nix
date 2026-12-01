@@ -33,7 +33,7 @@ disconnected_format = ""
 [[block]]
 block = "music"
 player = "spotify"
-format = " $icon {$combo.str(max_w:20) $play $next |}"
+format = " {$combo.str(max_w:20) $play $next |}"
 
 [[block]]
 block = "time"
