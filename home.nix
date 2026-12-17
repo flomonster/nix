@@ -80,7 +80,6 @@ in {
 
     # Communication
     discord
-    element-desktop
     signal-desktop
     slack
 
