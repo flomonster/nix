@@ -8,14 +8,14 @@ output DP-2 mode 1920x1080 pos 2760 0 transform 270 bg ~/.config/wallpaper/verti
 output DP-3 mode 1920x1080 pos 6400 410 bg ~/.config/wallpaper/secondary.png fill
 
 # Define workspace
-set $tag1 
-set $tag2 
+set $tag1 
+set $tag2 
 set $tag3 
-set $tag4 
-set $tag5 
+set $tag4 
+set $tag5 
 set $tag6 
 set $tag7 
-set $tag8 
+set $tag8 
 set $tag9 
 set $tag0 
 
